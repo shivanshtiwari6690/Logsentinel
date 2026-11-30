@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run / Debug LogSentinel",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/logsentinel",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb",
+      "preLaunchTask": "Build LogSentinel (C11)"
+    },
+    {
+      "name": "Run LogSentinel Demo Mode",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/logsentinel",
+      "args": ["--demo"],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb",
+      "preLaunchTask": "Build LogSentinel (C11)"
+    }
+  ]
+}

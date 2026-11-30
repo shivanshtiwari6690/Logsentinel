@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build LogSentinel (C11)",
+      "type": "shell",
+      "command": "make all",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Compile LogSentinel with gcc -std=c11 -Wall -Wextra -pedantic"
+    },
+    {
+      "label": "Run LogSentinel Interactive Menu",
+      "type": "shell",
+      "command": "make run",
+      "dependsOn": "Build LogSentinel (C11)",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      }
+    },
+    {
+      "label": "Run LogSentinel Demo Output",
+      "type": "shell",
+      "command": "make demo",
+      "dependsOn": "Build LogSentinel (C11)",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      }
+    },
+    {
+      "label": "Run LogSentinel Unit Tests",
+      "type": "shell",
+      "command": "make test",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    }
+  ]
+}

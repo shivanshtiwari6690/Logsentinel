@@ -1,0 +1,13 @@
+# LogSentinel Proxy Activity Dataset (Library & Campus Web Proxy Simulation)
+# Format: username,IP,timestamp,proxy_type,resource,status
+student101,192.168.1.10,10:05,LIBRARY_PROXY,IEEE_Xplore,ALLOWED
+student104,10.14.2.45,10:11,LIBRARY_PROXY,ACM_Digital_Library,AUTH_FAILED
+student104,10.14.2.45,10:12,LIBRARY_PROXY,IEEE_Xplore,AUTH_FAILED
+student104,10.14.2.45,10:13,LIBRARY_PROXY,SpringerLink,AUTH_FAILED
+student107,10.14.3.19,10:20,CAMPUS_PROXY,research-portal.edu,ALLOWED
+student112,172.16.5.21,10:25,CAMPUS_PROXY,restricted-torrent-node,ACCESS_DENIED
+student112,172.16.5.21,10:26,CAMPUS_PROXY,anonymous-vpn-gateway,ACCESS_DENIED
+student112,172.16.5.21,10:27,CAMPUS_PROXY,external-proxy-bypass,ACCESS_DENIED
+student112,172.16.5.21,10:28,CAMPUS_PROXY,external-proxy-bypass,ACCESS_DENIED
+faculty02,10.20.8.44,10:32,LIBRARY_PROXY,ScienceDirect,ALLOWED
+student118,10.20.6.33,11:08,LIBRARY_PROXY,JSTOR,ALLOWED

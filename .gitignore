@@ -1,0 +1,13 @@
+# Compiled objects & binaries
+*.o
+logsentinel
+test_suite
+
+# Generated reports
+security_report.txt
+
+# macOS
+.DS_Store
+
+# VS Code local overrides (keep tasks/launch/settings)
+.vscode/*.log
