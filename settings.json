@@ -1,0 +1,15 @@
+{
+  "C_Cpp.default.cStandard": "c11",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/include"
+  ],
+  "files.associations": {
+    "*.h": "c"
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.fileDirectoryAsCwd": false,
+  "code-runner.executorMap": {
+    "c": "cd \"$workspaceRoot\" && make all && ./logsentinel"
+  }
+}
